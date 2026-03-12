@@ -1,1 +1,11 @@
-
+{
+  "name": "blox-fruits-stocks-bot",
+  "version": "1.0.0",
+  "description": "Blox Fruits Stock Discord Bot",
+  "main": "index.js",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "node-fetch": "^3.3.2"
+  }
+}
